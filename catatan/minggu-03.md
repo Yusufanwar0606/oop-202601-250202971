@@ -13,7 +13,8 @@ kendala yang saya temui adalah saat mengubah/menambahkan code ,terjadinya error 
 - Alat yang dipakai: claude
 - Bagian yang dibantu AI: Penjelasan konsep inheritance, penggunaan super(), dan pengecekan struktur class.
 - Prompt utama: 
-    - 
-    -
-- Yang saya ubah atau tolak dari saran AI, dan alasannya:
-- Satu hal yang saya pahami lebih baik sekarang:
+    - pengkodeannya seperti apa dalam minggu 3 dengan materi inheritance?
+    - jelaskan perbaris codingan inheritancenya dan kegunaannya untuk apa?
+    - field itu apaan?
+- Yang saya ubah atau tolak dari saran AI, dan alasannya: saya ubah/ rombak sedikit codingannya,karena ada yang kurang sesuai dengan materi yang sudah dijelaskan
+- Satu hal yang saya pahami lebih baik sekarang: saya memahami bahwa inheritance digunakan untuk mewariskan atribut dan perilaku utama, hal ini kode dapat digunakan kembali tanpa perlu menulis ulang di setiap class nya
